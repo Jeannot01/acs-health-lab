@@ -1,0 +1,24 @@
+# Secrets and local configuration
+.env
+.env.*
+*.env
+secrets/
+*.pem
+*.key
+*.pfx
+*.kdbx
+
+# Lab evidence stays local until it has been redacted
+evidence/raw/
+*.pcap
+*.pcapng
+config*.xml
+*.zip
+
+# Tooling noise
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
+.vscode/
