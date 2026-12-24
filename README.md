@@ -9,7 +9,7 @@ Hub repository for a security portfolio built around a simulated dental clinic, 
 | Module | Repository | Focus | Status |
 |---|---|---|---|
 | M0 | acs-health-lab (this repo) | Lab inventory, Microsoft 365 tenant joined to Sentinel, data connectors | In progress |
-| M1 | identity-lab | Users, Conditional Access, Intune, SSO, SCIM, joiner/mover/leaver automation | Planned |
+| M1 | identity-lab | Users, Conditional Access, Intune, SSO, SCIM, joiner/mover/leaver automation | In progress |
 | M2 | m365-security | Email protection, data-loss prevention, audit log | Planned |
 | M3 | detection-as-code | Detection rules in Git, deployed to Sentinel | Planned |
 | M4 | triage-copilot | Local-LLM alert triage assistant | Planned |
